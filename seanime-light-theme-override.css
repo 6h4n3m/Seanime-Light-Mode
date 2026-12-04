@@ -477,6 +477,40 @@ html :where(*, ::before, ::after) {
     color: var(--foreground) !important;
 }
 
+[data-media-page-header-progress-badge] {
+    padding-inline: 0.7rem !important;
+    border-radius: 0.55rem !important;
+    background-color: rgba(250, 247, 240, 0.92) !important;
+    border: 1px solid rgba(56, 47, 35, 0.16) !important;
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.82),
+        0 1px 3px rgba(36, 30, 22, 0.09),
+        0 1px 1px rgba(36, 30, 22, 0.05) !important;
+    backdrop-filter: blur(6px) !important;
+    font-variant-numeric: tabular-nums !important;
+}
+
+[data-media-page-header-progress-badge] [data-media-page-header-progress-total] {
+    color: var(--muted) !important;
+    opacity: 0.85 !important;
+    font-weight: 600 !important;
+    margin-left: 0.08rem !important;
+}
+
+[data-anilist-media-entry-modal-edit-button] {
+    background-color: rgba(250, 247, 240, 0.92) !important;
+    border: 1px solid rgba(56, 47, 35, 0.16) !important;
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.82),
+        0 1px 3px rgba(36, 30, 22, 0.09) !important;
+    backdrop-filter: blur(6px) !important;
+}
+
+[data-anilist-media-entry-modal-edit-button]:hover {
+    background-color: var(--paper-highlighter) !important;
+    border-color: rgba(56, 47, 35, 0.28) !important;
+}
+
 .UI-Badge__root.bg-indigo-50 {
     color: var(--indigo) !important;
 }
