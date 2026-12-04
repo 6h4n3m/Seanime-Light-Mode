@@ -1252,8 +1252,7 @@ media-captions-menu {
 
 [data-vaul-drawer]:has([data-torrent-search-drawer-content]) [data-torrent-search-drawer-content] :is(
     [data-torrent-search-smart-search-provider-param-container],
-    [data-torrent-search-container-torrents-container] > :not([data-torrent-preview-item]),
-    [data-torrent-preview-list] > :not([data-torrent-preview-item])
+    [data-torrent-preview-list] > .UI-ScrollArea__root
 ) {
     background-color: rgba(250, 247, 240, 0.82) !important;
     border-color: var(--border) !important;
