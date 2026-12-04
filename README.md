@@ -15,19 +15,19 @@ A custom CSS override that brings a full light theme to [Seanime Denshi](https:/
 
 <table>
   <tr>
-    <td><a href="https://github.com/user-attachments/assets/05f1cea9-4ced-4ea7-80b3-8b78ba4bc033"><img width="400" alt="Home" src="https://github.com/user-attachments/assets/05f1cea9-4ced-4ea7-80b3-8b78ba4bc033" /></a></td>
-    <td><a href="https://github.com/user-attachments/assets/8e1c1657-f9f4-4a37-97d4-0f6a88c34b27"><img width="400" alt="Library" src="https://github.com/user-attachments/assets/8e1c1657-f9f4-4a37-97d4-0f6a88c34b27" /></a></td>
-    <td><a href="https://github.com/user-attachments/assets/abef6826-deb7-4c18-bae4-290775f6f801"><img width="400" alt="Anime Entry" src="https://github.com/user-attachments/assets/abef6826-deb7-4c18-bae4-290775f6f801" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/home.png"><img width="400" alt="Home" src="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/home.png" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/discover.png"><img width="400" alt="Discover" src="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/discover.png" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/my-lists.png"><img width="400" alt="My Lists" src="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/my-lists.png" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/user-attachments/assets/db8e716c-ffbd-4917-b6f6-94652a39faf7"><img width="400" alt="Episodes" src="https://github.com/user-attachments/assets/db8e716c-ffbd-4917-b6f6-94652a39faf7" /></a></td>
-    <td><a href="https://github.com/user-attachments/assets/b0767772-ac1b-464d-91ac-0781dcd07f4b"><img width="400" alt="Torrents" src="https://github.com/user-attachments/assets/b0767772-ac1b-464d-91ac-0781dcd07f4b" /></a></td>
-    <td><a href="https://github.com/user-attachments/assets/bd847ae5-a37c-4b8d-9e84-bdee4ead3d6c"><img width="400" alt="Schedule" src="https://github.com/user-attachments/assets/bd847ae5-a37c-4b8d-9e84-bdee4ead3d6c" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/episodes.png"><img width="400" alt="Anime Entry &amp; Episodes" src="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/episodes.png" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/torrent-search.png"><img width="400" alt="Torrent Search" src="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/torrent-search.png" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/search.png"><img width="400" alt="Advanced Search" src="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/search.png" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/user-attachments/assets/512fa7fa-3df8-4b38-a4b0-e74204afffc6"><img width="400" alt="Settings" src="https://github.com/user-attachments/assets/512fa7fa-3df8-4b38-a4b0-e74204afffc6" /></a></td>
-    <td></td>
-    <td></td>
+    <td><a href="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/schedule.png"><img width="400" alt="Schedule" src="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/schedule.png" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/auto-downloader.png"><img width="400" alt="Auto Downloader" src="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/auto-downloader.png" /></a></td>
+    <td><a href="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/settings.png"><img width="400" alt="Settings" src="https://raw.githubusercontent.com/6h4n3m/Seanime-Light-Mode/assets/screenshots/settings.png" /></a></td>
   </tr>
 </table>
 
@@ -40,7 +40,7 @@ A custom CSS override that brings a full light theme to [Seanime Denshi](https:/
 
 ## Reporting Issues
 
-If you encounter a bug or visual glitch, please [open an issue](https://github.com/ahmed/Seanime-Light-Mode/issues/new?template=bug_report.md) on GitHub. Include your Seanime version (found in Settings > About) and a screenshot of the problem so it can be resolved quickly.
+If you encounter a bug or visual glitch, please [open an issue](https://github.com/6h4n3m/Seanime-Light-Mode/issues/new?template=bug_report.md) on GitHub. Include your Seanime version (found in Settings > About) and a screenshot of the problem so it can be resolved quickly.
 
 ## License
 
