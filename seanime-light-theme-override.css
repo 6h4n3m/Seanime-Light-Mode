@@ -905,8 +905,8 @@ media-captions-menu {
 [data-torrent-preview-item][data-is-selected="true"],
 [data-torrent-preview-item].border-brand-200 {
     border-color: var(--brand) !important;
-    background-color: rgba(82, 67, 203, 0.09) !important;
-    box-shadow: 0 0 0 1px var(--brand), 0 6px 18px -4px rgba(82, 67, 203, 0.18) !important;
+    background-color: #ece8f6 !important;
+    box-shadow: 0 0 0 1px var(--brand), 0 6px 18px -4px rgba(82, 67, 203, 0.2) !important;
 }
 
 [data-torrent-preview-item] :is(
@@ -914,12 +914,33 @@ media-captions-menu {
     [data-torrent-preview-item-release-group],
     [data-torrent-preview-item-metadata] p,
     [data-torrent-preview-item-subcontent],
-    [data-torrent-preview-item-subcontent] *,
-    [data-torrent-item-seeders-badge],
-    [data-torrent-item-seeders-badge] span
+    [data-torrent-preview-item-subcontent] :not([data-torrent-item-seeders-badge]):not([data-torrent-item-seeders-badge] *)
 ) {
     color: var(--muted) !important;
     opacity: 1 !important;
+}
+
+[data-torrent-preview-item] [data-torrent-item-seeders-badge] {
+    height: 1.7rem !important;
+    padding-inline: 0.6rem !important;
+    border-radius: 0.45rem !important;
+    gap: 0.3rem !important;
+    background-color: var(--subtle) !important;
+    border: 1px solid var(--border) !important;
+    opacity: 1 !important;
+}
+
+[data-torrent-preview-item] [data-torrent-item-seeders-badge] > span:nth-child(2) {
+    font-weight: 600 !important;
+    font-variant-numeric: tabular-nums !important;
+}
+
+[data-torrent-preview-item] [data-torrent-item-seeders-badge] .text-\[--muted\] {
+    color: var(--muted) !important;
+}
+
+[data-torrent-preview-item] :is([data-torrent-item-resolution-badge], .UI-Badge__root.px-1) {
+    padding-inline: 0.45rem !important;
 }
 
 [data-torrent-preview-item] :is(
@@ -951,8 +972,8 @@ media-captions-menu {
 }
 
 [data-torrent-preview-item][data-is-selected="true"] [data-torrent-preview-item-image-end-gradient] {
-    --tw-gradient-from: #ebe7f3 var(--tw-gradient-from-position) !important;
-    --tw-gradient-via: #ebe7f3 var(--tw-gradient-via-position) !important;
+    --tw-gradient-from: #ece8f6 var(--tw-gradient-from-position) !important;
+    --tw-gradient-via: #ece8f6 var(--tw-gradient-via-position) !important;
 }
 
 /* Entry metadata score chips should stay frameless when the caller asks for transparency. */
