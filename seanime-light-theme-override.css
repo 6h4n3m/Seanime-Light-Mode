@@ -8,36 +8,38 @@ html.dark,
 [data-mode="dark"] {
     color-scheme: light !important;
 
-    /* Light-mode neutral ramp from 9e099d95. Low numbers remain text shades,
-       high numbers become light surfaces so existing dark:* gray utilities work. */
-    --color-gray-50: 24 24 27 !important;
-    --color-gray-100: 39 39 42 !important;
-    --color-gray-200: 52 52 56 !important;
-    --color-gray-300: 82 82 91 !important;
-    --color-gray-400: 106 106 114 !important;
-    --color-gray-500: 120 120 128 !important;
-    --color-gray-600: 150 150 158 !important;
-    --color-gray-700: 200 200 206 !important;
-    --color-gray-800: 224 224 228 !important;
-    --color-gray-900: 238 238 241 !important;
-    --color-gray-950: 248 248 250 !important;
-    --color-gray-default: 120 120 128 !important;
+    /* Warm cream / linen neutral ramp. Low numbers remain warm ink shades,
+       high numbers become warm paper surfaces so existing dark:* gray utilities work
+       cohesively without stark blue-white glare. */
+    --color-gray-50: 32 30 27 !important;
+    --color-gray-100: 44 41 37 !important;
+    --color-gray-200: 61 57 51 !important;
+    --color-gray-300: 87 82 74 !important;
+    --color-gray-400: 115 109 99 !important;
+    --color-gray-500: 138 131 120 !important;
+    --color-gray-600: 168 161 149 !important;
+    --color-gray-700: 206 199 187 !important;
+    --color-gray-800: 226 220 208 !important;
+    --color-gray-900: 237 232 221 !important;
+    --color-gray-950: 247 244 236 !important;
+    --color-gray-default: 138 131 120 !important;
 
-    --foreground: rgb(39 39 42) !important;
-    --background: #f7f7f8 !important;
+    --foreground: rgb(44 41 37) !important;
+    --foregorund: rgb(44 41 37) !important;
+    --background: #f3efe6 !important;
     --brand: rgb(82 67 203) !important;
 
     --slate: #475569 !important;
-    --gray: rgb(105 105 110) !important;
-    --zinc: #52525b !important;
-    --neutral: #525252 !important;
+    --gray: rgb(110 104 94) !important;
+    --zinc: #57524a !important;
+    --neutral: #57534e !important;
     --stone: #57534e !important;
     --red: #b91c1c !important;
     --orange: #c2410c !important;
     --amber: #b45309 !important;
     --yellow: #a16207 !important;
     --lime: #4d7c0f !important;
-    --green: #154f37 !important;
+    --green: #155e3f !important;
     --emerald: #047857 !important;
     --teal: #0f766e !important;
     --cyan: #0e7490 !important;
@@ -50,21 +52,22 @@ html.dark,
     --pink: #be185d !important;
     --rose: #be123c !important;
 
-    --border: rgba(0, 0, 0, 0.1) !important;
+    --border: rgba(56, 47, 35, 0.13) !important;
     --ring: rgb(97 82 223) !important;
-    --muted: rgba(0, 0, 0, 0.68) !important;
-    --muted-highlight: rgba(0, 0, 0, 0.75) !important;
-    --faint: rgba(0, 0, 0, 0.4) !important;
+    --muted: rgba(44, 41, 37, 0.68) !important;
+    --muted-highlight: rgba(44, 41, 37, 0.78) !important;
+    --faint: rgba(44, 41, 37, 0.45) !important;
 
-    --paper: #ffffff !important;
-    --paper-elevated: #f1f1f3 !important;
-    --paper-highlighter: #ffffff !important;
-    --subtle: rgba(0, 0, 0, 0.04) !important;
-    --subtle-highlight: rgba(0, 0, 0, 0.06) !important;
-    --scrollbar-thumb: rgba(0, 0, 0, 0.25) !important;
-    --scrollbar-thumb-hover: rgba(0, 0, 0, 0.35) !important;
-    --media-card-popup-background: #ffffff !important;
-    --hover-from-background-color: #ececef !important;
+    --paper: #faf7f0 !important;
+    --paper-lighter: #ebe5d8 !important;
+    --paper-elevated: #ebe5d8 !important;
+    --paper-highlighter: #fdfbf7 !important;
+    --subtle: rgba(56, 47, 35, 0.055) !important;
+    --subtle-highlight: rgba(56, 47, 35, 0.09) !important;
+    --scrollbar-thumb: rgba(56, 47, 35, 0.24) !important;
+    --scrollbar-thumb-hover: rgba(56, 47, 35, 0.36) !important;
+    --media-card-popup-background: #fbf9f3 !important;
+    --hover-from-background-color: #e6dfd1 !important;
 }
 
 html,
@@ -74,7 +77,7 @@ body,
     color: var(--foreground) !important;
 }
 
-html * {
+html :where(*, ::before, ::after) {
     border-color: var(--border);
 }
 
@@ -253,7 +256,8 @@ html * {
 .dark .dark\:text-white,
 .dark .dark\:hover\:text-white:hover,
 .dark .dark\:data-\[current\=true\]\:text-white[data-current="true"],
-.dark .dark\:data-\[state\=active\]\:text-white[data-state="active"] {
+.dark .dark\:data-\[state\=active\]\:text-white[data-state="active"],
+.dark .dark\:data-\[state\=open\]\:text-white[data-state="open"] {
     color: var(--foreground) !important;
 }
 
@@ -281,13 +285,15 @@ html * {
 }
 
 .UI-Button_root:is(.bg-green-500),
-.bg-green-500.text-white {
-    background-color: #154f37 !important;
+.bg-green-500.text-white,
+.UI-Badge__root.bg-green-500 {
+    background-color: #155e3f !important;
     color: #ffffff !important;
 }
 
 .UI-Button_root:is(.bg-red-500),
-.bg-red-500.text-white {
+.bg-red-500.text-white,
+.UI-Badge__root.bg-red-500 {
     background-color: #b91c1c !important;
     color: #ffffff !important;
 }
@@ -299,7 +305,8 @@ html * {
 }
 
 .UI-Button_root.bg-brand-500,
-.bg-brand-500.text-white {
+.bg-brand-500.text-white,
+.UI-Badge__root.bg-brand-500 {
     --tw-bg-opacity: 1 !important;
     background-color: rgb(82 67 203) !important;
     color: #ffffff !important;
@@ -309,6 +316,16 @@ html * {
 .UI-Badge__root.bg-indigo-500 {
     background-color: #4338ca !important;
     color: #ffffff !important;
+}
+
+:is(
+    .UI-Button_root,
+    .UI-Switch__root,
+    .UI-Input__root,
+    .UI-Select__root,
+    .UI-Combobox__root
+):focus-visible {
+    --tw-ring-color: var(--ring) !important;
 }
 
 .UI-Button_root:is(.text-gray-600, .text-gray-300, .text-gray-200, .text-\[--gray\]) {
@@ -331,7 +348,7 @@ html * {
     color: var(--foreground) !important;
 }
 
-.UI-Button_root:is(.bg-transparent):not(.border-\[--brand\]):not(.border-\[--red\]):not(.border-\[--orange\]):not(.border-\[--green\]) {
+.UI-Button_root:is(.bg-transparent):not(.border-\[--brand\]):not(.border-\[--red\]):not(.border-\[--orange\]):not(.border-\[--green\]):not(.text-\[--brand\]):not(.text-\[--red\]):not(.text-\[--orange\]):not(.text-\[--green\]) {
     color: var(--muted) !important;
 }
 
@@ -350,7 +367,28 @@ html * {
 }
 
 .UI-StaticTabs__trigger[data-current="true"] {
-    background-color: var(--subtle) !important;
+    background-color: var(--paper) !important;
+    box-shadow: 0 1px 3px rgba(36, 30, 22, 0.1), inset 0 0 0 1px var(--border) !important;
+}
+
+.UI-VerticalMenu__item[data-current="true"],
+.UI-Card__root > .UI-Tabs__trigger[data-state="active"] {
+    color: var(--brand) !important;
+}
+
+.UI-VerticalMenu__item[data-current="true"] {
+    background-color: rgba(82, 67, 203, 0.1) !important;
+    box-shadow: inset 0 0 0 1px rgba(82, 67, 203, 0.18) !important;
+}
+
+.UI-Card__root > .UI-Tabs__trigger[data-state="active"] [class*="bg-"] {
+    background-color: rgba(82, 67, 203, 0.1) !important;
+    box-shadow: inset 0 0 0 1px rgba(82, 67, 203, 0.18) !important;
+}
+
+.UI-VerticalMenu__item[data-current="true"] .UI-VerticalMenu__itemIcon,
+.UI-Card__root > .UI-Tabs__trigger[data-state="active"] svg {
+    color: var(--brand) !important;
 }
 
 /* Media entry headers sit over artwork. In dark mode Seanime uses white text and
@@ -410,12 +448,26 @@ html * {
     border-color: var(--border) !important;
 }
 
-.UI-Badge__root.text-gray-800,
-.UI-Badge__root.text-gray-900,
-.UI-Badge__root.text-white,
-.UI-Badge__root.bg-gray-100,
-.UI-Badge__root.bg-gray-800,
-.UI-Badge__root.bg-gray-900 {
+.UI-Badge__root:where(
+    .text-gray-800,
+    .text-gray-900,
+    .bg-gray-100,
+    .bg-gray-800,
+    .bg-gray-900,
+    .text-white:not(
+        [class*="bg-green-"],
+        [class*="bg-emerald-"],
+        [class*="bg-red-"],
+        [class*="bg-orange-"],
+        [class*="bg-amber-"],
+        [class*="bg-blue-"],
+        [class*="bg-indigo-"],
+        [class*="bg-purple-"],
+        [class*="bg-brand-"],
+        [data-media-entry-audience-score],
+        [data-media-entry-progress-badge]
+    )
+) {
     background-color: var(--subtle) !important;
     color: var(--foreground) !important;
 }
@@ -504,28 +556,57 @@ html * {
     color: var(--foreground) !important;
 }
 
-.UI-Input__root {
+.UI-Input__root,
+.UI-Select__root,
+.UI-Combobox__root {
     background-color: var(--paper) !important;
     border-color: var(--border) !important;
     color: var(--foreground) !important;
 }
 
-.UI-Input__root.bg-gray-100,
-.UI-Input__root.bg-gray-50,
-.UI-Input__root.bg-gray-800,
 .UI-Input__root:disabled,
-.UI-Input__root[disabled] {
-    background-color: var(--subtle) !important;
+.UI-Input__root[disabled],
+.UI-Select__root:disabled,
+.UI-Select__root[disabled] {
+    background-color: var(--paper-lighter) !important;
 }
 
-.UI-Input__root:hover {
-    background-color: var(--subtle-highlight) !important;
+.UI-Input__root:not(:disabled):hover,
+.UI-Select__root:not(:disabled):hover,
+.UI-Combobox__root:not(:disabled):hover {
+    background-color: var(--paper-highlighter) !important;
+    border-color: rgba(56, 47, 35, 0.24) !important;
 }
 
 .UI-Input__root:focus,
-.UI-Input__root:focus-visible {
-    background-color: var(--paper) !important;
-    border-color: rgb(150 150 158) !important;
+.UI-Input__root:focus-visible,
+.UI-Select__root:focus,
+.UI-Select__root:focus-visible,
+.UI-Combobox__root:focus,
+.UI-Combobox__root:focus-visible {
+    background-color: var(--paper-highlighter) !important;
+    border-color: var(--brand) !important;
+}
+
+.UI-Switch__root[data-state="unchecked"] {
+    background-color: rgb(var(--color-gray-700)) !important;
+    border-color: rgba(56, 47, 35, 0.18) !important;
+}
+
+.UI-Switch__root[data-state="unchecked"]:hover {
+    background-color: rgb(var(--color-gray-600)) !important;
+}
+
+.UI-Switch__root[data-state="checked"] {
+    background-color: var(--brand) !important;
+    border-color: var(--brand) !important;
+}
+
+.UI-Switch__thumb,
+.UI-Switch__thumb[data-state="unchecked"],
+.UI-Switch__thumb[data-state="checked"] {
+    background-color: #ffffff !important;
+    box-shadow: 0 1px 3px rgba(24, 20, 15, 0.28) !important;
 }
 
 .UI-Input__addons--addon,
@@ -534,20 +615,20 @@ html * {
 .UI-PageHeader__title,
 .UI-Table__head,
 .UI-NavigationMenu__trigger[data-current="true"] {
-    background-color: var(--paper-elevated) !important;
+    background-color: var(--paper-lighter) !important;
     color: var(--foreground) !important;
     border-color: var(--border) !important;
 }
 
 .UI-Tooltip__content {
-    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12) !important;
+    box-shadow: 0 12px 32px rgba(36, 30, 22, 0.14) !important;
 }
 
 .code,
 pre,
 .cm-editor,
 .cm-gutters {
-    background-color: rgb(238 238 241) !important;
+    background-color: rgb(var(--color-gray-900)) !important;
     color: var(--foreground) !important;
 }
 
@@ -558,7 +639,7 @@ pre,
 
 .cm-activeLine,
 .cm-activeLineGutter {
-    background-color: rgb(224 224 228) !important;
+    background-color: rgb(var(--color-gray-800)) !important;
 }
 
 /* App-specific panels and cards that used dark-only gray surfaces. */
@@ -573,22 +654,22 @@ pre,
 
 .bg-gray-950,
 [class*="bg-gray-950/"] {
-    background-color: rgb(248 248 250 / var(--tw-bg-opacity, 1)) !important;
+    background-color: rgb(var(--color-gray-950) / var(--tw-bg-opacity, 1)) !important;
 }
 
 .bg-gray-900,
 [class*="bg-gray-900/"] {
-    background-color: rgb(238 238 241 / var(--tw-bg-opacity, 1)) !important;
+    background-color: rgb(var(--color-gray-900) / var(--tw-bg-opacity, 1)) !important;
 }
 
 .bg-gray-800,
 [class*="bg-gray-800/"] {
-    background-color: rgb(224 224 228 / var(--tw-bg-opacity, 1)) !important;
+    background-color: rgb(var(--color-gray-800) / var(--tw-bg-opacity, 1)) !important;
 }
 
 .bg-gray-700,
 [class*="bg-gray-700/"] {
-    background-color: rgb(200 200 206 / var(--tw-bg-opacity, 1)) !important;
+    background-color: rgb(var(--color-gray-700) / var(--tw-bg-opacity, 1)) !important;
 }
 
 .border-gray-800,
@@ -603,7 +684,7 @@ pre,
 .hover\:border-gray-700:hover,
 .hover\:border-gray-600:hover,
 .dark .dark\:hover\:border-gray-600:hover {
-    border-color: rgba(0, 0, 0, 0.18) !important;
+    border-color: rgba(56, 47, 35, 0.24) !important;
 }
 
 .hover\:bg-gray-900:hover,
@@ -654,16 +735,82 @@ media-captions-menu {
 
 /* Calendar cells: the app remains in dark mode, so dark:hover:text-white would
    otherwise create white text on light cells. */
+[data-schedule-calendar] {
+    background-color: var(--paper) !important;
+    border-color: var(--border) !important;
+    box-shadow: 0 2px 10px rgba(36, 30, 22, 0.05) !important;
+}
+
+[data-schedule-calendar-header] {
+    background-color: var(--paper-lighter) !important;
+    border-color: var(--border) !important;
+}
+
+[data-schedule-calendar-day-item] {
+    background-color: var(--background) !important;
+    border: 1px solid rgba(56, 47, 35, 0.09) !important;
+}
+
+[data-schedule-calendar-day-item]:hover {
+    border-color: rgba(56, 47, 35, 0.24) !important;
+}
+
+[data-schedule-calendar-day-item].opacity-20 {
+    opacity: 0.68 !important;
+}
+
+[data-schedule-calendar-day-background].opacity-20 {
+    opacity: 0.56 !important;
+}
+
+[data-schedule-calendar-day-item]:hover [data-schedule-calendar-day-background].opacity-20 {
+    opacity: 0.72 !important;
+}
+
+[data-schedule-calendar-day-background].opacity-80 {
+    opacity: 0.88 !important;
+}
+
+[data-schedule-calendar-day-background-image] {
+    filter: saturate(1.16) contrast(1.1) brightness(0.95) !important;
+}
+
+[data-schedule-calendar-day-background-gradient] {
+    background-image: linear-gradient(
+        to top,
+        rgba(243, 239, 230, 0.96) 0%,
+        rgba(243, 239, 230, 0.82) 24%,
+        rgba(243, 239, 230, 0.28) 48%,
+        transparent 72%
+    ) !important;
+}
+
 [data-schedule-calendar] [data-schedule-calendar-day-date],
 [data-schedule-calendar] [data-schedule-calendar-day-date]:hover,
 [data-schedule-calendar] [data-schedule-calendar-day-item]:hover [data-schedule-calendar-day-date] {
     color: var(--foreground) !important;
 }
 
+[data-schedule-calendar] [data-schedule-calendar-day-item]:has([data-schedule-calendar-day-background]) [data-schedule-calendar-day-date]:not(.bg-white):not(.bg-\[--foreground\]) {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 1.75rem !important;
+    height: 1.75rem !important;
+    border-radius: 9999px !important;
+    font-weight: 600 !important;
+    background-color: rgba(250, 247, 240, 0.82) !important;
+    backdrop-filter: blur(4px) !important;
+    box-shadow: 0 1px 3px rgba(36, 30, 22, 0.12) !important;
+}
+
+[data-schedule-calendar] [data-schedule-calendar-day-date].bg-white,
 [data-schedule-calendar] [data-schedule-calendar-day-date].bg-\[--foreground\],
-[data-schedule-calendar] [data-schedule-calendar-day-date][class*="bg-[--foreground]"] {
-    background-color: var(--foreground) !important;
-    color: var(--background) !important;
+[data-schedule-calendar] [data-schedule-calendar-day-date][class*="bg-[--foreground]"],
+[data-schedule-calendar] [data-schedule-calendar-day-item]:hover [data-schedule-calendar-day-date].bg-white {
+    background-color: var(--brand) !important;
+    color: #ffffff !important;
+    box-shadow: 0 2px 6px rgba(82, 67, 203, 0.32) !important;
 }
 
 [data-schedule-calendar] :is(
@@ -690,20 +837,20 @@ media-captions-menu {
     background-color: var(--paper) !important;
     color: var(--foreground) !important;
     border-color: var(--border) !important;
-    box-shadow: 0 18px 42px rgba(15, 23, 42, 0.14) !important;
+    box-shadow: 0 18px 42px rgba(36, 30, 22, 0.16) !important;
 }
 
 .UI-Alert__root.fixed[class*="bg-[--background]"] :is(
     .UI-Alert__description,
     .UI-Alert__description *,
-    .UI-Button__root,
-    .UI-Button__root *
+    .UI-Button_root,
+    .UI-Button_root *
 ) {
     color: var(--foreground) !important;
     opacity: 1 !important;
 }
 
-/* Torrent search rows: cancel the dark-only subtitle fade and keep metadata readable. */
+/* Torrent search rows: cancel the dark-only subtitle fade and keep metadata, hover, and selection crisp. */
 [data-torrent-preview-item] {
     background-color: var(--paper) !important;
     border-color: var(--border) !important;
@@ -711,8 +858,21 @@ media-captions-menu {
 }
 
 [data-torrent-preview-item]:hover {
-    border-color: rgba(0, 0, 0, 0.22) !important;
-    background-color: rgb(250 250 251) !important;
+    border-color: rgba(56, 47, 35, 0.28) !important;
+    background-color: var(--paper-highlighter) !important;
+    box-shadow: 0 4px 14px -4px rgba(36, 30, 22, 0.1) !important;
+}
+
+[data-torrent-preview-item][data-is-best-release="true"]:not([data-is-selected="true"]) {
+    border-color: rgba(4, 120, 87, 0.45) !important;
+    background-color: rgba(4, 120, 87, 0.06) !important;
+}
+
+[data-torrent-preview-item][data-is-selected="true"],
+[data-torrent-preview-item].border-brand-200 {
+    border-color: var(--brand) !important;
+    background-color: rgba(82, 67, 203, 0.09) !important;
+    box-shadow: 0 0 0 1px var(--brand), 0 6px 18px -4px rgba(82, 67, 203, 0.18) !important;
 }
 
 [data-torrent-preview-item] :is(
@@ -739,6 +899,26 @@ media-captions-menu {
 
 [data-torrent-preview-item] [data-torrent-preview-item-image] {
     filter: saturate(1.05) contrast(1.03) !important;
+    opacity: 0.2 !important;
+}
+
+[data-torrent-preview-item]:hover [data-torrent-preview-item-image] {
+    opacity: 0.28 !important;
+}
+
+[data-torrent-preview-item] [data-torrent-preview-item-image-end-gradient] {
+    --tw-gradient-from: var(--paper) var(--tw-gradient-from-position) !important;
+    --tw-gradient-via: var(--paper) var(--tw-gradient-via-position) !important;
+}
+
+[data-torrent-preview-item]:hover [data-torrent-preview-item-image-end-gradient] {
+    --tw-gradient-from: var(--paper-highlighter) var(--tw-gradient-from-position) !important;
+    --tw-gradient-via: var(--paper-highlighter) var(--tw-gradient-via-position) !important;
+}
+
+[data-torrent-preview-item][data-is-selected="true"] [data-torrent-preview-item-image-end-gradient] {
+    --tw-gradient-from: #ebe7f3 var(--tw-gradient-from-position) !important;
+    --tw-gradient-via: #ebe7f3 var(--tw-gradient-via-position) !important;
 }
 
 /* Entry metadata score chips should stay frameless when the caller asks for transparency. */
@@ -766,7 +946,7 @@ media-captions-menu {
     background-color: var(--paper) !important;
     color: var(--foreground) !important;
     border-color: var(--border) !important;
-    box-shadow: 0 18px 42px rgba(15, 23, 42, 0.16) !important;
+    box-shadow: 0 18px 42px rgba(36, 30, 22, 0.16) !important;
 }
 
 .UI-ContextMenu__item,
@@ -781,7 +961,7 @@ media-captions-menu {
 .UI-ContextMenu__subTrigger[data-disabled],
 .UI-DropdownMenu__item[data-disabled],
 .UI-DropdownMenu__subTrigger[data-disabled] {
-    color: rgba(39, 39, 42, 0.58) !important;
+    color: var(--faint) !important;
     opacity: 1 !important;
 }
 
@@ -808,15 +988,27 @@ media-captions-menu {
     background-color: var(--border) !important;
 }
 
-/* Modal surfaces are light now; headings inside them must not inherit dark-mode white text. */
-.UI-Modal__content {
+/* Modal and non-reader drawer surfaces are light now; headings inside them must not inherit dark-mode white text. */
+.UI-Modal__overlay,
+.UI-Drawer__overlay {
+    background-color: rgba(28, 25, 21, 0.36) !important;
+    backdrop-filter: blur(8px) saturate(1.02) !important;
+}
+
+.UI-Modal__content,
+.UI-Drawer__content:not([class*="!bg-[#000]"]):not(:has(.manga-reader-action-display)) {
     background-color: var(--paper) !important;
     color: var(--foreground) !important;
     border-color: var(--border) !important;
+    box-shadow: 0 22px 54px rgba(36, 30, 22, 0.18) !important;
 }
 
-.UI-Modal__content :is(
+:is(
+    .UI-Modal__content,
+    .UI-Drawer__content:not([class*="!bg-[#000]"]):not(:has(.manga-reader-action-display))
+) :is(
     .UI-Modal__title,
+    .UI-Drawer__title,
     h1,
     h2,
     h3,
@@ -829,8 +1021,12 @@ media-captions-menu {
     color: var(--foreground) !important;
 }
 
-.UI-Modal__content :is(
+:is(
+    .UI-Modal__content,
+    .UI-Drawer__content:not([class*="!bg-[#000]"]):not(:has(.manga-reader-action-display))
+) :is(
     .UI-Modal__description,
+    .UI-Drawer__description,
     .text-\[--muted\],
     [class*="text-gray-400"],
     [class*="text-gray-500"]
@@ -838,11 +1034,17 @@ media-captions-menu {
     color: var(--muted) !important;
 }
 
-.UI-Modal__content .UI-Modal__close {
+:is(
+    .UI-Modal__content .UI-Modal__close,
+    .UI-Drawer__content:not([class*="!bg-[#000]"]):not(:has(.manga-reader-action-display)) .UI-Drawer__close
+) {
     color: var(--muted) !important;
 }
 
-.UI-Modal__content .UI-Modal__close:hover {
+:is(
+    .UI-Modal__content .UI-Modal__close,
+    .UI-Drawer__content:not([class*="!bg-[#000]"]):not(:has(.manga-reader-action-display)) .UI-Drawer__close
+):hover {
     color: var(--foreground) !important;
 }
 
@@ -851,7 +1053,7 @@ media-captions-menu {
     background-color: var(--paper) !important;
     color: var(--foreground) !important;
     border-color: var(--border) !important;
-    box-shadow: 0 18px 42px rgba(15, 23, 42, 0.16) !important;
+    box-shadow: 0 18px 42px rgba(36, 30, 22, 0.16) !important;
 }
 
 .UI-Popover__root :is(
@@ -880,7 +1082,7 @@ media-captions-menu {
 
 .UI-Popover__root .UI-Calendar__outside,
 .UI-Popover__root .UI-Calendar__disabled {
-    color: rgba(39, 39, 42, 0.45) !important;
+    color: var(--faint) !important;
 }
 
 .UI-Popover__root .UI-Calendar__today:not(.UI-Calendar__selected) {
@@ -975,17 +1177,17 @@ media-captions-menu {
     color: var(--muted) !important;
 }
 
-/* Torrent download/search drawer: preserve the original see-through overlay feel in light mode. */
+/* Torrent download/search drawer: preserve the original see-through overlay feel in warm paper mode. */
 [data-vaul-overlay] {
-    background-color: rgba(15, 23, 42, 0.28) !important;
+    background-color: rgba(28, 25, 21, 0.34) !important;
     backdrop-filter: blur(10px) saturate(1.02) !important;
 }
 
 [data-vaul-drawer]:has([data-torrent-search-drawer-content]) {
-    background-color: rgba(255, 255, 255, 0.82) !important;
+    background-color: rgba(246, 242, 234, 0.88) !important;
     color: var(--foreground) !important;
-    border-color: rgba(0, 0, 0, 0.12) !important;
-    box-shadow: 0 -18px 60px rgba(15, 23, 42, 0.18) !important;
+    border-color: var(--border) !important;
+    box-shadow: 0 -18px 60px rgba(36, 30, 22, 0.18) !important;
     backdrop-filter: blur(18px) saturate(1.08) !important;
 }
 
@@ -994,40 +1196,185 @@ media-captions-menu {
 }
 
 [data-vaul-drawer]:has([data-torrent-search-drawer-content]) [data-torrent-search-drawer-content] :is(
-    [data-torrent-preview-item],
     [data-torrent-search-smart-search-provider-param-container],
-    [data-torrent-search-container-torrents-container] > *,
-    [data-torrent-preview-list] > *
+    [data-torrent-search-container-torrents-container] > :not([data-torrent-preview-item]),
+    [data-torrent-preview-list] > :not([data-torrent-preview-item])
 ) {
-    background-color: rgba(255, 255, 255, 0.72) !important;
-    border-color: rgba(0, 0, 0, 0.1) !important;
+    background-color: rgba(250, 247, 240, 0.82) !important;
+    border-color: var(--border) !important;
+}
+
+[data-vaul-drawer]:has([data-torrent-search-drawer-content]) [data-torrent-search-drawer-content] [data-torrent-preview-item]:not([data-is-selected="true"]):not(:hover):not([data-is-best-release="true"]) {
+    background-color: rgba(250, 247, 240, 0.86) !important;
+    border-color: var(--border) !important;
+}
+
+/* Media cards: hover popup elevation and readable badges over cover artwork. */
+[data-media-entry-card-hover-popup] {
+    background-color: var(--media-card-popup-background) !important;
+    border-color: rgba(56, 47, 35, 0.16) !important;
+    box-shadow: 0 16px 38px -8px rgba(36, 30, 22, 0.2), 0 4px 12px -2px rgba(36, 30, 22, 0.09) !important;
+}
+
+[data-media-entry-progress-badge],
+[data-media-entry-card-hover-popup] [data-media-entry-progress-badge] {
+    background-color: rgba(24, 22, 19, 0.78) !important;
+    backdrop-filter: blur(6px) !important;
+    color: #faf7f0 !important;
+    border-color: transparent !important;
+}
+
+[data-media-entry-progress-badge] [data-media-entry-progress-badge-progress],
+[data-media-entry-progress-badge] [data-media-entry-progress-badge-top] {
+    color: #faf7f0 !important;
+}
+
+[data-media-entry-progress-badge] [data-media-entry-progress-badge-progress-total] {
+    color: rgba(250, 247, 240, 0.7) !important;
+}
+
+[data-media-entry-card-body-releasing-badge-container] .UI-Badge__root {
+    background-color: rgba(67, 56, 202, 0.92) !important;
+    color: #ffffff !important;
+    border-color: rgba(255, 255, 255, 0.22) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28) !important;
+}
+
+[data-media-entry-card-body-library-badge] .UI-Badge__root {
+    background-color: rgba(180, 83, 9, 0.92) !important;
+    color: #ffffff !important;
+    border-color: transparent !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22) !important;
+}
+
+[data-media-entry-card-body-missing-episodes-badge-container] .UI-Badge__root {
+    background-color: rgba(24, 22, 19, 0.86) !important;
+    color: #faf7f0 !important;
+    border-color: rgba(255, 255, 255, 0.14) !important;
+    backdrop-filter: blur(6px) !important;
+}
+
+[data-media-entry-score-badge] {
+    background-color: rgba(67, 56, 202, 0.9) !important;
+    color: #ffffff !important;
+}
+
+[data-media-entry-card-overlay] .bg-gray-950 {
+    background-color: rgba(24, 22, 19, 0.84) !important;
+    backdrop-filter: blur(6px) !important;
+    color: #faf7f0 !important;
+}
+
+[data-media-entry-card-overlay] .bg-gray-950 * {
+    color: #faf7f0 !important;
+}
+
+[data-media-entry-card-overlay] .bg-gray-950 .text-\[--muted\] {
+    color: rgba(250, 247, 240, 0.68) !important;
+}
+
+[data-media-entry-card-overlay] .bg-gray-700 {
+    background-color: rgba(38, 34, 29, 0.8) !important;
+    backdrop-filter: blur(6px) !important;
+    color: rgba(250, 247, 240, 0.92) !important;
+}
+
+/* Carousel pagination dots & hero slide indicators. */
+.group\/dot-button > .bg-white {
+    background-color: var(--brand) !important;
+    opacity: 1 !important;
+}
+
+.group\/dot-button > .bg-gray-600 {
+    background-color: rgba(44, 41, 37, 0.22) !important;
+    opacity: 1 !important;
+}
+
+.group\/dot-button:hover > .bg-gray-600 {
+    background-color: rgba(44, 41, 37, 0.4) !important;
+}
+
+button[aria-label^="Go to slide"].bg-\[--muted\] {
+    background-color: var(--brand) !important;
+}
+
+button[aria-label^="Go to slide"].bg-\[--subtle\] {
+    background-color: rgba(44, 41, 37, 0.2) !important;
+}
+
+button[aria-label^="Go to slide"].bg-\[--subtle\]:hover {
+    background-color: rgba(44, 41, 37, 0.38) !important;
 }
 
 /* Page header banners (home/discover hero + media entry header): the light-mode
    --background makes Seanime's from-[--background] overlay gradients fade the
-   artwork toward near-white, so banners read washed out. Restore clarity with a
-   contrast/saturation lift. */
+   artwork toward warm cream, so banners need a subtle contrast/saturation lift. */
 [data-discover-page-header-banner-image] img,
 [data-media-page-header-banner-image] {
-    filter: saturate(1.3) contrast(1.2) brightness(0.86) !important;
+    filter: saturate(1.26) contrast(1.18) brightness(0.88) !important;
 }
 
 /* Discover hero title is white with a faint dark shadow (a dark-mode holdover).
-   On light/bright banners that fails the contrast test, so bring it in line with
-   the rest of the light theme: dark text over the (strengthened) left scrim, the
-   same dark-text-on-light-scrim treatment the media entry header already uses. */
+   Keep dark ink over a widened warm-paper left scrim, and frame the score chip cleanly. */
 [data-discover-page-header] .text-white {
     color: var(--foreground) !important;
     text-shadow: none !important;
 }
 
-/* Strengthen the discover hero's left-to-right scrim gradients so the dark text
-   column stays legible regardless of how bright the banner behind it is. */
-[data-discover-page-header-banner-image] [class*="bg-gradient-to-r"] {
-    opacity: 0.9 !important;
+[data-discover-page-header] [data-media-entry-audience-score] {
+    background-color: rgba(250, 247, 240, 0.88) !important;
+    border-color: var(--border) !important;
+    backdrop-filter: blur(8px) !important;
+    box-shadow: 0 1px 3px rgba(36, 30, 22, 0.06) !important;
 }
 
-/* Episode thumbnails: light-mode gray remapping must not turn media overlays white. */
+/* Strengthen and widen the discover hero's left-to-right scrim so the synopsis
+   column stays legible regardless of how busy or bright the banner behind it is. */
+[data-discover-page-header-banner-image] [class*="bg-gradient-to-r"] {
+    background-image: linear-gradient(
+        to right,
+        var(--background) 0%,
+        var(--background) 28%,
+        rgba(243, 239, 230, 0.88) 46%,
+        rgba(243, 239, 230, 0.35) 68%,
+        transparent 100%
+    ) !important;
+    opacity: 0.96 !important;
+}
+
+/* Episode cards & thumbnails: frame episode grid cards on warm paper and clearly
+   mute watched episodes when idle without bleaching bright frames. */
+[data-episode-grid-item] {
+    background-color: var(--paper) !important;
+    border: 1px solid var(--border) !important;
+    box-shadow: 0 1px 3px rgba(36, 30, 22, 0.04) !important;
+}
+
+[data-episode-grid-item][data-is-watched="true"] {
+    background-color: rgba(243, 239, 230, 0.72) !important;
+    border-color: rgba(56, 47, 35, 0.09) !important;
+    box-shadow: none !important;
+}
+
+[data-episode-grid-item][data-is-watched="true"] [data-episode-grid-item-content] {
+    opacity: 0.8;
+    transition: opacity 150ms ease;
+}
+
+[data-episode-grid-item]:hover {
+    background-color: var(--paper-highlighter) !important;
+    border-color: rgba(56, 47, 35, 0.24) !important;
+    box-shadow: 0 6px 18px -6px rgba(36, 30, 22, 0.1) !important;
+}
+
+[data-episode-grid-item]:hover [data-episode-grid-item-content] {
+    opacity: 1;
+}
+
+[data-episode-grid-item-image-background] {
+    background-color: #1c1917 !important;
+}
+
 [data-episode-grid-item] [data-episode-grid-item-image],
 [data-episode-card] [data-episode-card-image] {
     filter: saturate(1.06) contrast(1.04) !important;
@@ -1035,17 +1382,19 @@ media-captions-menu {
 
 [data-episode-grid-item][data-is-watched="true"] [data-episode-grid-item-image],
 [data-episode-card][data-is-watched="true"] [data-episode-card-image] {
-    opacity: 0.72 !important;
+    opacity: 0.58 !important;
+    filter: saturate(0.92) contrast(1.02) !important;
 }
 
 [data-episode-grid-item]:hover [data-episode-grid-item-image],
 [data-episode-card]:hover [data-episode-card-image] {
     opacity: 1 !important;
+    filter: saturate(1.06) contrast(1.04) brightness(1) !important;
 }
 
 [data-episode-grid-item-action-overlay],
 [data-episode-card-action-icon] {
-    background-color: rgba(0, 0, 0, 0.58) !important;
+    background-color: rgba(20, 18, 15, 0.58) !important;
     color: #ffffff !important;
 }
 

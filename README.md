@@ -4,10 +4,10 @@ A custom CSS override that brings a full light theme to [Seanime Denshi](https:/
 
 ## Features
 
-- Full light-mode color scheme with neutral grays and legible contrast
-- Overrides for all major UI components: buttons, badges, alerts, inputs, modals, context menus, tabs, and more
-- Media entry headers, episode cards, and torrent search rows all styled for light backgrounds
-- Player, manga reader, and code blocks stay dark where appropriate
+- Warm cream/paper light-mode color scheme designed to minimize glare and eye strain
+- Overrides for all major UI components: buttons, badges, alerts, inputs, selects, switches, modals, drawers, context menus, tabs, and more
+- Media entry headers, episode cards, media card hover popups, and torrent search rows (including hover and selection states) styled for light backgrounds
+- Media player and manga reader stay dark where appropriate, while code blocks and editors match the warm paper palette
 - Calendar, date picker, and popover surfaces fully themed
 - Works with Seanime's built-in Custom CSS setting -- no extensions or forks required
 
