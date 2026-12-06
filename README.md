@@ -38,6 +38,10 @@ A custom CSS override that brings a full light theme to [Seanime Denshi](https:/
 3. Copy the entire contents of [`seanime-light-theme-override.css`](seanime-light-theme-override.css) and paste it into the Custom CSS text area.
 4. Save settings -- the light theme applies instantly.
 
+### Typography Override (Optional)
+
+[`seanime-typography-override.css`](seanime-typography-override.css) is an optional companion stylesheet that prioritizes **Literata** for headings, **Ubuntu** for UI text, and **Berkeley Mono Variable** for monospace and code editor surfaces, while preserving Seanime's built-in font stacks as fallbacks. If desired, paste its contents directly after [`seanime-light-theme-override.css`](seanime-light-theme-override.css) in the Custom CSS text area before saving.
+
 ## Reporting Issues
 
 If you encounter a bug or visual glitch, please [open an issue](https://github.com/6h4n3m/Seanime-Light-Mode/issues/new?template=bug_report.md) on GitHub. Include your Seanime version (found in Settings > About) and a screenshot of the problem so it can be resolved quickly.

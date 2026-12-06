@@ -1,0 +1,146 @@
+/*
+ * Seanime typography override for the built-in Custom CSS setting.
+ *
+ * Prepends preferred fonts ("Literata" for headings, "Ubuntu" for sans-serif,
+ * "Berkeley Mono Variable" for monospace) ahead of Seanime's built-in font
+ * stacks so users without those fonts installed gracefully fall back to
+ * Seanime's defaults.
+ */
+
+:root,
+:host {
+    /* Root UI sans-serif stack (prepends Ubuntu to Seanime's default html/:host stack) */
+    --seanime-font-sans:
+        "Ubuntu",
+        "Inter Variable",
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        "Helvetica Neue",
+        Arial,
+        sans-serif;
+
+    /* Headings stack (prepends Literata ahead of the sans-serif stack so missing-font fallback stays clean) */
+    --seanime-font-heading:
+        "Literata",
+        "Literata Variable",
+        var(--seanime-font-sans);
+
+    /* Sonner toast stack (prepends Ubuntu + Inter Variable while keeping emoji fallbacks) */
+    --seanime-font-toaster:
+        "Ubuntu",
+        "Inter Variable",
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        "Helvetica Neue",
+        Arial,
+        "Noto Sans",
+        sans-serif,
+        "Apple Color Emoji",
+        "Segoe UI Emoji",
+        "Segoe UI Symbol",
+        "Noto Color Emoji";
+
+    /* Media Chrome player controls stack (prepends Ubuntu to Media Chrome's default stack) */
+    --seanime-font-media:
+        "Ubuntu",
+        "Inter Variable",
+        Inter,
+        "Inter Fallback",
+        Roboto,
+        "Helvetica Neue",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    /* HTML5 / VTT captions overlay stack (prepends Ubuntu to Seanime's sans-serif cue rule) */
+    --seanime-font-captions:
+        "Ubuntu",
+        "Inter Variable",
+        sans-serif;
+
+    /* Standard monospace stack (prepends Berkeley Mono Variable to Seanime's Tailwind mono stack) */
+    --seanime-font-mono:
+        "Berkeley Mono Variable",
+        ui-monospace,
+        SFMono-Regular,
+        Menlo,
+        Monaco,
+        Consolas,
+        "Liberation Mono",
+        "Courier New",
+        monospace;
+
+    /* CodeMirror 6 editor stack (prepends Berkeley Mono Variable to Playground & CodeMirror defaults) */
+    --seanime-font-editor:
+        "Berkeley Mono Variable",
+        "JetBrains Mono",
+        Menlo,
+        Monaco,
+        Consolas,
+        "Andale Mono",
+        "Ubuntu Mono",
+        "Liberation Mono",
+        "Courier New",
+        monospace;
+}
+
+/* Primary application UI */
+html,
+:host,
+body {
+    font-family: var(--seanime-font-sans) !important;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+[role="heading"] {
+    font-family: var(--seanime-font-heading) !important;
+    font-optical-sizing: auto;
+}
+
+/* Sonner toast notifications */
+[data-sonner-toaster] {
+    font-family: var(--seanime-font-toaster) !important;
+}
+
+/* Media Chrome video player controls (both element property and Shadow DOM custom property) */
+media-controller {
+    --media-font-family: var(--seanime-font-media) !important;
+    font-family: var(--seanime-font-media) !important;
+}
+
+/* HTML5 / WebVTT captions overlay */
+:where([data-part="captions"]) {
+    font-family: var(--seanime-font-captions) !important;
+}
+
+/* Semantic monospace elements and utilities */
+code,
+kbd,
+samp,
+pre,
+.font-mono,
+.code {
+    font-family: var(--seanime-font-mono) !important;
+}
+
+/* CodeMirror 6 editors & autocomplete tooltips (Extension Playground, custom configs) */
+.cm-editor,
+.cm-editor .cm-scroller,
+.cm-scroller,
+.cm-tooltip.cm-tooltip-autocomplete > ul {
+    font-family: var(--seanime-font-editor) !important;
+}
