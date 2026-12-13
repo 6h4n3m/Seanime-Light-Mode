@@ -1,10 +1,10 @@
-/*
- * Seanime typography override for the built-in Custom CSS setting.
- *
- * Prepends preferred fonts ("Literata" for headings, "Ubuntu" for sans-serif,
- * "Berkeley Mono Variable" for monospace) ahead of Seanime's built-in font
- * stacks so users without those fonts installed gracefully fall back to
- * Seanime's defaults.
+/*!
+ * Name:        Seanime Light Mode — Typography Override
+ * Version:     2.0.4
+ * Description: Optional typography override for Seanime's built-in Custom CSS setting. Prepends preferred fonts ("Literata" for headings, "Ubuntu" for sans-serif, "Berkeley Mono Variable" for monospace) ahead of Seanime's built-in font stacks so users without those fonts installed gracefully fall back to Seanime's defaults.
+ * Author:      Ahmed Ghanem (@6h4n3m)
+ * Repository:  https://github.com/6h4n3m/Seanime-Light-Mode
+ * License:     CC0-1.0
  */
 
 :root,
