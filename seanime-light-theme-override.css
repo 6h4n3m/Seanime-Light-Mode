@@ -1456,3 +1456,16 @@ button[aria-label^="Go to slide"].bg-\[--subtle\]:hover {
 [data-episode-card-action-icon] * {
     color: #ffffff !important;
 }
+
+.dark [data-episode-grid-item] [data-episode-grid-item-filler-badge],
+[data-episode-grid-item] [data-episode-grid-item-filler-badge] {
+    background-color: rgba(180, 83, 9, 0.92) !important;
+    color: #ffffff !important;
+    border-color: transparent !important;
+    backdrop-filter: blur(6px) !important;
+    box-shadow: 0 2px 6px rgba(36, 30, 22, 0.22) !important;
+}
+
+[data-episode-grid-item][data-is-filler="true"] [data-episode-grid-item-image-container].border-yellow-900 {
+    border-color: rgba(180, 83, 9, 0.72) !important;
+}
