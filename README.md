@@ -33,14 +33,45 @@ A custom CSS override that brings a full light theme to [Seanime Denshi](https:/
 
 ## Installation
 
-1. Open Seanime in your browser or Seanime Denshi.
-2. Go to **Settings > User Interface > CSS > Custom CSS**.
-3. Copy the entire contents of [`seanime-light-theme-override.css`](seanime-light-theme-override.css) and paste it into the Custom CSS text area.
-4. Save settings -- the light theme applies instantly.
+Open Seanime in your browser or Seanime Denshi, go to **Settings > User Interface > CSS > Custom CSS**, and choose one of the methods below before clicking **Save**.
+
+### Option 1: Import via jsDelivr (Recommended)
+
+Paste the `@import` rules below (omit the second line if you don't want the optional typography override):
+
+```css
+@import url("https://cdn.jsdelivr.net/gh/6h4n3m/Seanime-Light-Mode@2/seanime-light-theme-override.css");
+@import url("https://cdn.jsdelivr.net/gh/6h4n3m/Seanime-Light-Mode@2/seanime-typography-override.css");
+```
+
+- **Versioning:** `@2` automatically tracks the latest `2.x.x` release. You can also pin an exact release tag (e.g. `@2.0.3`) for immutable caching, or use `@master` for the latest commit.
+- **Caching:** Mutable refs (`@2`, `@master`) are cached on jsDelivr for up to ~12 hours. Query strings (like `?v=2`) do **not** bust jsDelivr's CDN cache—change the `@version` tag in the URL or clear it via the [jsDelivr Purge Tool](https://www.jsdelivr.com/tools/purge).
+
+### Option 2: Local Assets via Symlinks (Offline / Live Editing)
+
+Seanime serves its own `assets` directory at `/assets/`, which lets you load the stylesheets directly from a local clone of this repo with zero copy-pasting and instant reloads after edits:
+
+1. Symlink (or copy) the stylesheets into Seanime's `assets` directory (typically `~/.config/Seanime/assets/` on Linux):
+   ```bash
+   ln -s "/path/to/Seanime-Light-Mode/seanime-light-theme-override.css" ~/.config/Seanime/assets/
+   ln -s "/path/to/Seanime-Light-Mode/seanime-typography-override.css" ~/.config/Seanime/assets/
+   ```
+2. Paste the `@import` rules into Seanime's Custom CSS text area:
+   ```css
+   @import url("/assets/seanime-light-theme-override.css");
+   @import url("/assets/seanime-typography-override.css");
+   ```
+   *(If you use Seanime Denshi where the page origin differs from the server URL, use the full server URL such as `http://127.0.0.1:43211/assets/...`.)*
+
+### Option 3: Manual Copy & Paste
+
+1. Copy the entire contents of [`seanime-light-theme-override.css`](seanime-light-theme-override.css) and paste it into the Custom CSS text area.
+2. *(Optional)* Paste the contents of [`seanime-typography-override.css`](seanime-typography-override.css) directly below it.
+3. Save settings -- the light theme applies instantly.
 
 ### Typography Override (Optional)
 
-[`seanime-typography-override.css`](seanime-typography-override.css) is an optional companion stylesheet that prioritizes **Literata** for headings, **Ubuntu** for UI text, and **Berkeley Mono Variable** for monospace and code editor surfaces, while preserving Seanime's built-in font stacks as fallbacks. If desired, paste its contents directly after [`seanime-light-theme-override.css`](seanime-light-theme-override.css) in the Custom CSS text area before saving.
+[`seanime-typography-override.css`](seanime-typography-override.css) is an optional companion stylesheet that prioritizes **Literata** for headings, **Ubuntu** for UI text, and **Berkeley Mono Variable** for monospace and code editor surfaces, while preserving Seanime's built-in font stacks as fallbacks.
 
 ## Reporting Issues
 
